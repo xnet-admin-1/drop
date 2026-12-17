@@ -1,6 +1,8 @@
 box
 drop
 drop-*
+# Explicit compiled binary ignore
+/drop-arm64
 release/
 data/
 ztproxy/build/
